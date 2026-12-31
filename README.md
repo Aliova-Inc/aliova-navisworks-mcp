@@ -1,7 +1,7 @@
 # Aliova MCP for Navisworks
 
-Connects **Navisworks Manage 2026** to **Claude** through a local MCP server.
-Relie **Navisworks Manage 2026** à **Claude** par un serveur MCP local.
+Connects **Navisworks Manage** to **Claude** through a local MCP server.
+Relie **Navisworks Manage** à **Claude** par un serveur MCP local.
 
 [English](#english) · [Français](#français)
 
